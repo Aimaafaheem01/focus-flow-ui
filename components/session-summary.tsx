@@ -120,8 +120,8 @@ export function SessionSummary({
           </h1>
 
           <p className="text-gray-500 mt-3 max-w-xl">
-            Here's a breakdown of your reading activity and
-            cognitive effort throughout this session.
+            Here&apos;s a breakdown of your reading activity and
+cognitive effort throughout this session.
           </p>
         </div>
 
